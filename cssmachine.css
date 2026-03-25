@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.titulo {
+  display: flex;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  justify-content: center;
+  border: 2px solid rgb(98, 60, 11);
+  background-color: saddlebrown;
+  height: 60px;
+  color: wheat;
+}
+body {
+  background-color: navajowhite;
+  background-image: url();
+}
+
+.imagem {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 155px;
+  width: 600px;
+  background-image: url(./relógio-removebg-preview.png);
+}
+
+.mensagem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 100px;
+}
+
+.inicio {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 20px;
+  width: 100dvw;
+  height: 40dvh;
+}
+
+.conta {
+  display: flex;
+  border: 2px solid darkgoldenrod;
+  gap: 10px 20px;
+  text-align: justify;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 1em;
+  flex-wrap: wrap;
+  margin-top: 1em;
+}
+
+.octal {
+  display: flex;
+  text-align: left;
+}
+
+.input {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+}
+
+.conta div {
+  background-color: rgba(184, 135, 11, 0.453);
+  border-radius: 1em;
+  display: flex;
+  align-items: center;
+}
+
+.direita img,
+.esquerda img {
+  width: auto;
+  height: auto;
+  mix-blend-mode: multiply;
+}
+
+.centro {
+    padding: 5em 1em;
+    height: 15em;
+    background-color: bisque;
+    border-radius: 1em;
+    box-shadow: 0px 4px 10px rgba(188, 127, 57, 0.729);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.centro select {
+    width: 50%;
+}

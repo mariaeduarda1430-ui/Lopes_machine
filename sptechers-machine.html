@@ -1,0 +1,106 @@
+<!-- Criado por Marise Miranda | 2017.1 -->
+<!-- Adaptado por Matheus Matos | 2025.1 -->
+
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPTecher's Machine</title>
+    <link rel="stylesheet" href="cssmachine.css">
+</head>
+
+<body>
+    <center class="fundo">
+        <div class="tt">
+            <h1 class="titulo">SPTecher's Machine</h1>
+        </div>
+        <div class="imagem"></div>
+        <div class="mensagem">
+            <div class="inicio">
+                <div class="esquerda">
+                    <img src="./images2.png" alt="">
+                </div>
+                <div class="centro">
+                    <div class="alinharCima">
+                        <select id="select_numero">
+                            <option value="#">Selecione uma base</option>
+                            <option value="10">Decimal</option>
+                            <option value="8">Octal</option>
+                            <option value="16">Hexadecimal</option>
+                            <option value="2">Binário</option>
+                        </select>
+                        <h3>Digite um número</h3>
+                        <div class="input">
+                            <input id="demo1" type="text" placeholder="Ex: 42">
+                        </div>
+                    </div>
+
+                    <button onclick="converter()">Converter</button>
+
+                    <div class="alinharBaixo">
+                        <h3>Resultados:</h3>
+                        <div class="conta">
+                            <p>Octal:</p>
+                            <div id="demo2"></div>
+
+                            <p>Hexadecimal:</p>
+                            <div id="demo3"></div>
+
+                            <p>Binário:</p>
+                            <div id="demo4"></div>
+                            <p>Decimal:</p>
+                            <div id="demo5"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="direita">
+                    <img src="./imagem2.jfif" alt="">
+                </div>
+
+            </div>
+
+
+        </div>
+    </center>
+
+    <script>
+        function converter() {
+            let decimal = demo1.value;
+            let numero = select_numero.value;
+
+            if (numero == 8) {
+                let conta8 = parseInt(decimal, 8)
+
+                demo2.innerHTML = `${decimal}`
+                demo3.innerHTML = conta8.toString(16);
+                demo4.innerHTML = conta8.toString(2);
+                demo5.innerHTML = conta8.toString(10);
+            } else if (numero == 16) {
+                let conta16 = parseInt(decimal, 16)
+
+                demo2.innerHTML = conta16.toString(8);
+                demo3.innerHTML = `${decimal}`;
+                demo4.innerHTML = conta16.toString(2);
+                demo5.innerHTML = conta16.toString(10);
+            } else if (numero == 2) {
+                let conta2 = parseInt(decimal, 2)
+
+                demo2.innerHTML = conta2.toString(8);
+                demo3.innerHTML = conta2.toString(16);
+                demo4.innerHTML = `${decimal}`;
+                demo5.innerHTML = conta2.toString(10);
+            } else if (numero == 10) {
+                let conta10 = parseInt(decimal, 10)
+
+                demo2.innerHTML = conta10.toString(8);
+                demo3.innerHTML = conta10.toString(16);
+                demo4.innerHTML = conta10.toString(2);
+                demo5.innerHTML = `${decimal}`;
+            }
+        }
+    </script>
+</body>
+
+</html>
